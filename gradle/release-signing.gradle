@@ -1,0 +1,19 @@
+def keystore = providers.environmentVariable('CRAFT_KEYSTORE').orNull
+def password = providers.environmentVariable('CRAFT_KEY_PASSWORD').orNull
+if (keystore != null || password != null) {
+    if (!keystore || !password || !rootProject.file(keystore).isFile()) {
+        throw new GradleException('Set CRAFT_KEYSTORE to the upload JKS and CRAFT_KEY_PASSWORD to its password.')
+    }
+    android {
+        signingConfigs {
+            release {
+                storeFile rootProject.file(keystore)
+                storeType 'JKS'
+                storePassword password
+                keyAlias 'craftwatch'
+                keyPassword password
+            }
+        }
+        buildTypes.release.signingConfig = signingConfigs.release
+    }
+}

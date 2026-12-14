@@ -1,0 +1,113 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Craft Watch Face</string>
+    <string-array name="world_names">
+        <item>Meadow Rise</item>
+        <item>Crystal Arsenal</item>
+        <item>Ember Rift</item>
+        <item>Violet Wyvern</item>
+        <item>Moss Golem</item>
+        <item>Ore Veins</item>
+        <item>Carpenter\'s Bench</item>
+        <item>Lantern Mine</item>
+        <item>Millbrook Village</item>
+        <item>Copper Circuit</item>
+        <item>Pasture Pals</item>
+        <item>Tidal Shrine</item>
+        <item>Explorer\'s Kit</item>
+        <item>Astral Gate</item>
+        <item>Granite Keep</item>
+        <item>Canopy Lodge</item>
+        <item>Moonbound</item>
+        <item>Dune Archive</item>
+        <item>Frost Camp</item>
+        <item>Cloudstead</item>
+    </string-array>
+    <string-array name="world_categories">
+        <item>Landscapes</item>
+        <item>Treasures</item>
+        <item>Underground</item>
+        <item>Night</item>
+        <item>Creatures</item>
+        <item>Underground</item>
+        <item>Treasures</item>
+        <item>Underground</item>
+        <item>Landscapes</item>
+        <item>Treasures</item>
+        <item>Creatures</item>
+        <item>Landscapes</item>
+        <item>Treasures</item>
+        <item>Night</item>
+        <item>Landscapes</item>
+        <item>Landscapes</item>
+        <item>Night</item>
+        <item>Landscapes</item>
+        <item>Landscapes</item>
+        <item>Landscapes</item>
+    </string-array>
+    <string-array name="world_descriptions">
+        <item>A bright meadow with terraced hills and a lone orchard tree.</item>
+        <item>Two forged tools and icy crystals in a blue mineral vault.</item>
+        <item>A lavafall pours through fractured pillars of basalt.</item>
+        <item>A winged silhouette crosses a lavender moon.</item>
+        <item>An amber-eyed stone guardian covered in moss.</item>
+        <item>Amber, garnet and teal ore catch the light in a quarry.</item>
+        <item>A workbench holds wood, tools and a folded blueprint.</item>
+        <item>A lantern lights the tracks through a deep stone tunnel.</item>
+        <item>A riverside hamlet with golden fields and a working mill.</item>
+        <item>Copper traces and glowing nodes laid into a dark board.</item>
+        <item>A woolly sheep and a little fox share a green pasture.</item>
+        <item>A stepped stone shrine rests beneath a school of fish.</item>
+        <item>Everyday expedition tools slotted into a lined travel case.</item>
+        <item>An ancient ring opens onto a lattice of violet starlight.</item>
+        <item>A blue-bannered fortress stands above a mountain pass.</item>
+        <item>A stilt lodge looks out from the crown of a jungle tree.</item>
+        <item>Little lantern spirits wander under a silver moon.</item>
+        <item>A sandstone archive rises above a field of shifting dunes.</item>
+        <item>A warm cabin, frosted pines and falling snow.</item>
+        <item>A tiny garden and a waterfall on a floating island.</item>
+    </string-array>
+    <string-array name="world_accents">
+        <item>#a8e56e</item>
+        <item>#58e5e8</item>
+        <item>#ff9a56</item>
+        <item>#c99aff</item>
+        <item>#bed86c</item>
+        <item>#ffbf6e</item>
+        <item>#ffc768</item>
+        <item>#ffa960</item>
+        <item>#ffd284</item>
+        <item>#ff9263</item>
+        <item>#ffd098</item>
+        <item>#79eee5</item>
+        <item>#c6ed8c</item>
+        <item>#f2a8ff</item>
+        <item>#9ac9ff</item>
+        <item>#c2f28d</item>
+        <item>#a9c5fb</item>
+        <item>#ffe0a2</item>
+        <item>#d4f3ff</item>
+        <item>#94f1cc</item>
+    </string-array>
+    <string name="world_label">World</string>
+    <string name="world_01_name">Meadow Rise</string>
+    <string name="world_02_name">Crystal Arsenal</string>
+    <string name="world_03_name">Ember Rift</string>
+    <string name="world_04_name">Violet Wyvern</string>
+    <string name="world_05_name">Moss Golem</string>
+    <string name="world_06_name">Ore Veins</string>
+    <string name="world_07_name">Carpenter\'s Bench</string>
+    <string name="world_08_name">Lantern Mine</string>
+    <string name="world_09_name">Millbrook Village</string>
+    <string name="world_10_name">Copper Circuit</string>
+    <string name="world_11_name">Pasture Pals</string>
+    <string name="world_12_name">Tidal Shrine</string>
+    <string name="world_13_name">Explorer\'s Kit</string>
+    <string name="world_14_name">Astral Gate</string>
+    <string name="world_15_name">Granite Keep</string>
+    <string name="world_16_name">Canopy Lodge</string>
+    <string name="world_17_name">Moonbound</string>
+    <string name="world_18_name">Dune Archive</string>
+    <string name="world_19_name">Frost Camp</string>
+    <string name="world_20_name">Cloudstead</string>
+</resources>

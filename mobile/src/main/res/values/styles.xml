@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.CraftWatch" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:windowBackground">#101715</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:colorAccent">#D6F68E</item>
+    </style>
+</resources>

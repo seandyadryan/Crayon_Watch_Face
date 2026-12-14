@@ -1,0 +1,146 @@
+<?xml version='1.0' encoding='utf-8'?>
+<WatchFace width="480" height="480">
+    <UserConfigurations>
+        <ListConfiguration id="world" displayName="world_label" defaultValue="0">
+            <ListOption id="0" displayName="world_01_name" screenReaderText="world_01_name" icon="world_01_swatch" />
+            <ListOption id="1" displayName="world_02_name" screenReaderText="world_02_name" icon="world_02_swatch" />
+            <ListOption id="2" displayName="world_03_name" screenReaderText="world_03_name" icon="world_03_swatch" />
+            <ListOption id="3" displayName="world_04_name" screenReaderText="world_04_name" icon="world_04_swatch" />
+            <ListOption id="4" displayName="world_05_name" screenReaderText="world_05_name" icon="world_05_swatch" />
+            <ListOption id="5" displayName="world_06_name" screenReaderText="world_06_name" icon="world_06_swatch" />
+            <ListOption id="6" displayName="world_07_name" screenReaderText="world_07_name" icon="world_07_swatch" />
+            <ListOption id="7" displayName="world_08_name" screenReaderText="world_08_name" icon="world_08_swatch" />
+            <ListOption id="8" displayName="world_09_name" screenReaderText="world_09_name" icon="world_09_swatch" />
+            <ListOption id="9" displayName="world_10_name" screenReaderText="world_10_name" icon="world_10_swatch" />
+            <ListOption id="10" displayName="world_11_name" screenReaderText="world_11_name" icon="world_11_swatch" />
+            <ListOption id="11" displayName="world_12_name" screenReaderText="world_12_name" icon="world_12_swatch" />
+            <ListOption id="12" displayName="world_13_name" screenReaderText="world_13_name" icon="world_13_swatch" />
+            <ListOption id="13" displayName="world_14_name" screenReaderText="world_14_name" icon="world_14_swatch" />
+            <ListOption id="14" displayName="world_15_name" screenReaderText="world_15_name" icon="world_15_swatch" />
+            <ListOption id="15" displayName="world_16_name" screenReaderText="world_16_name" icon="world_16_swatch" />
+            <ListOption id="16" displayName="world_17_name" screenReaderText="world_17_name" icon="world_17_swatch" />
+            <ListOption id="17" displayName="world_18_name" screenReaderText="world_18_name" icon="world_18_swatch" />
+            <ListOption id="18" displayName="world_19_name" screenReaderText="world_19_name" icon="world_19_swatch" />
+            <ListOption id="19" displayName="world_20_name" screenReaderText="world_20_name" icon="world_20_swatch" />
+        </ListConfiguration>
+    </UserConfigurations>
+    <Scene backgroundColor="#000000">
+        <Group name="World artwork" x="0" y="0" width="480" height="480" alpha="255">
+            <Variant mode="AMBIENT" target="alpha" value="0" />
+            <ListConfiguration id="world">
+                <ListOption id="0">
+                    <PartImage x="0" y="0" width="480" height="480">
+                        <Image resource="world_01" />
+                    </PartImage>
+                </ListOption>
+                <ListOption id="1">
+                    <PartImage x="0" y="0" width="480" height="480">
+                        <Image resource="world_02" />
+                    </PartImage>
+                </ListOption>
+                <ListOption id="2">
+                    <PartImage x="0" y="0" width="480" height="480">
+                        <Image resource="world_03" />
+                    </PartImage>
+                </ListOption>
+                <ListOption id="3">
+                    <PartImage x="0" y="0" width="480" height="480">
+                        <Image resource="world_04" />
+                    </PartImage>
+                </ListOption>
+                <ListOption id="4">
+                    <PartImage x="0" y="0" width="480" height="480">
+                        <Image resource="world_05" />
+                    </PartImage>
+                </ListOption>
+                <ListOption id="5">
+                    <PartImage x="0" y="0" width="480" height="480">
+                        <Image resource="world_06" />
+                    </PartImage>
+                </ListOption>
+                <ListOption id="6">
+                    <PartImage x="0" y="0" width="480" height="480">
+                        <Image resource="world_07" />
+                    </PartImage>
+                </ListOption>
+                <ListOption id="7">
+                    <PartImage x="0" y="0" width="480" height="480">
+                        <Image resource="world_08" />
+                    </PartImage>
+                </ListOption>
+                <ListOption id="8">
+                    <PartImage x="0" y="0" width="480" height="480">
+                        <Image resource="world_09" />
+                    </PartImage>
+                </ListOption>
+                <ListOption id="9">
+                    <PartImage x="0" y="0" width="480" height="480">
+                        <Image resource="world_10" />
+                    </PartImage>
+                </ListOption>
+                <ListOption id="10">
+                    <PartImage x="0" y="0" width="480" height="480">
+                        <Image resource="world_11" />
+                    </PartImage>
+                </ListOption>
+                <ListOption id="11">
+                    <PartImage x="0" y="0" width="480" height="480">
+                        <Image resource="world_12" />
+                    </PartImage>
+                </ListOption>
+                <ListOption id="12">
+                    <PartImage x="0" y="0" width="480" height="480">
+                        <Image resource="world_13" />
+                    </PartImage>
+                </ListOption>
+                <ListOption id="13">
+                    <PartImage x="0" y="0" width="480" height="480">
+                        <Image resource="world_14" />
+                    </PartImage>
+                </ListOption>
+                <ListOption id="14">
+                    <PartImage x="0" y="0" width="480" height="480">
+                        <Image resource="world_15" />
+                    </PartImage>
+                </ListOption>
+                <ListOption id="15">
+                    <PartImage x="0" y="0" width="480" height="480">
+                        <Image resource="world_16" />
+                    </PartImage>
+                </ListOption>
+                <ListOption id="16">
+                    <PartImage x="0" y="0" width="480" height="480">
+                        <Image resource="world_17" />
+                    </PartImage>
+                </ListOption>
+                <ListOption id="17">
+                    <PartImage x="0" y="0" width="480" height="480">
+                        <Image resource="world_18" />
+                    </PartImage>
+                </ListOption>
+                <ListOption id="18">
+                    <PartImage x="0" y="0" width="480" height="480">
+                        <Image resource="world_19" />
+                    </PartImage>
+                </ListOption>
+                <ListOption id="19">
+                    <PartImage x="0" y="0" width="480" height="480">
+                        <Image resource="world_20" />
+                    </PartImage>
+                </ListOption>
+            </ListConfiguration>
+        </Group>
+        <DigitalClock x="0" y="0" width="480" height="480">
+            <TimeText x="45" y="327" width="390" height="98" format="hh:mm" hourFormat="SYNC_TO_DEVICE" align="CENTER" alpha="255">
+                <Variant mode="AMBIENT" target="alpha" value="0" />
+                <Font family="SYNC_TO_DEVICE" size="85" weight="BOLD" color="#fff8ed" />
+            </TimeText>
+        </DigitalClock>
+        <DigitalClock x="0" y="0" width="480" height="480">
+            <TimeText x="45" y="183" width="390" height="98" format="hh:mm" hourFormat="SYNC_TO_DEVICE" align="CENTER" alpha="0">
+                <Variant mode="AMBIENT" target="alpha" value="255" />
+                <Font family="SYNC_TO_DEVICE" size="72" weight="BOLD" color="#b0b8bd" />
+            </TimeText>
+        </DigitalClock>
+    </Scene>
+</WatchFace>
